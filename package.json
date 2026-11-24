@@ -9,15 +9,15 @@
   "dependencies": {
     "flatted": "^3.4.4",
     "framer-motion": "latest",
-    "next": "^16.4.2",
+    "next": "^16.4.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
-    "@types/react": "^18.3.31",
+    "@types/react": "^18.3.32",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.4.2",
+    "eslint-config-next": "^16.4.6",
     "typescript": "^5.9.3"
   },
   "pnpm": {
